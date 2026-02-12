@@ -1,0 +1,15 @@
+{
+  "name": "kodnestcareers-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@8",
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:worker": "pnpm --filter worker dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "docker:up": "docker compose -f docker-compose.local.yml up -d",
+    "docker:down": "docker compose -f docker-compose.local.yml down"
+  }
+}
